@@ -11,5 +11,6 @@
         }
         list.clear();
         list.addAll(newList);
-    }`
+}
+`
 
